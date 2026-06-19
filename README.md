@@ -139,9 +139,35 @@ The launcher automatically:
 
 Each numbered folder corresponds to one pipeline stage (see [Pipeline Overview](#pipeline-overview) above). A `launcher.log` (from the bash launcher) and `pipeline.log` (from the R script) are written to the output directory for full traceability of a run.
 
-See [`results/example_output`](results/example_output) for the expected folder layout.
+[`results/example_output`](results/example_output) contains real output from a demo run, including plots (`.png`/`.pdf`), tables (`.csv`/`.tsv`), and serialized R objects (`.rds`) at each stage.
 
-> Note: due to the size of sequencing data and reference databases, actual result files (plots, tables, `.rds` objects) are not committed here — only the folder structure is shown. Add your own run's output locally as needed.
+### Example Results
+
+**Error model fit (DADA2)**
+
+![DADA2 forward-read error model](results/example_output/03_errors/Error_plot_F.png)
+
+**Phylum-level composition**
+
+![Phylum-level taxonomic composition](results/example_output/07_composition/composition_phylum.png)
+
+**Top 20 genus abundance heatmap**
+
+![Top 20 genus heatmap](results/example_output/07_composition/top20_genus_heatmap.png)
+
+**Alpha diversity (Chao1, Observed, Shannon, Simpson)**
+
+![Alpha diversity violin panel](results/example_output/08_alpha_diversity/alpha_violin_panel.png)
+
+**Beta diversity — PCoA (Bray-Curtis)**
+
+![Beta diversity PCoA plot](results/example_output/09_beta_diversity/beta_pcoa_bray.png)
+
+**Rarefaction curves**
+
+![Rarefaction curves](results/example_output/11_rarefaction/rarefaction_curves.png)
+
+> The repository includes the full output set for every stage (quality profiles, filtering stats, taxonomy tables, phyloseq objects, all composition/diversity plots, PERMANOVA and Kruskal-Wallis results, etc.) — the images above are a representative selection. Browse [`results/example_output`](results/example_output) for everything.
 
 ---
 

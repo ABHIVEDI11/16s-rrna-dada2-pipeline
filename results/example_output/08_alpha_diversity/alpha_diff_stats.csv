@@ -1,0 +1,5 @@
+"Metric","Test","group1","group2","statistic","p.value"
+"Observed","Kruskal-Wallis",NA,NA,3,0.391625176271089
+"Shannon","Kruskal-Wallis",NA,NA,3,0.391625176271089
+"Simpson","Kruskal-Wallis",NA,NA,3,0.391625176271089
+"Chao1","Kruskal-Wallis",NA,NA,3,0.391625176271089

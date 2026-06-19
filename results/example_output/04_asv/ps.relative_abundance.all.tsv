@@ -1,0 +1,63 @@
+ASV	Kingdom	Phylum	Class	Order	Family	Genus	ERR2730149	ERR2730341	ERR2730277	ERR2730213
+ASV00001	Archaea	Euryarchaeota	Methanobacteria	Methanobacteriales	Methanobacteriaceae	Methanobrevibacter	1	0	0	0
+ASV00002	Bacteria	Proteobacteria	Gammaproteobacteria	Pseudomonadales	Halomonadaceae	Halomonas	0	0.415094339622642	0	0
+ASV00003	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Murimonas	0	0	0.238095238095238	0
+ASV00004	Bacteria	Firmicutes	Bacilli	Erysipelotrichales	Erysipelatoclostridiaceae	Erysipelatoclostridium	0	0	0	0.222222222222222
+ASV00005	Bacteria	Proteobacteria	Gammaproteobacteria	Pseudomonadales	Halomonadaceae	Halomonas	0	0	0.166666666666667	0
+ASV00006	Bacteria	Firmicutes	Clostridia	NA	NA	NA	0	0	0.119047619047619	0
+ASV00009	Bacteria	Firmicutes	Clostridia	Clostridia vadinBB60 group	NA	NA	0	0.0943396226415094	0	0
+ASV00010	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0.0943396226415094	0	0
+ASV00007	Bacteria	Firmicutes	Bacilli	Bacillales	Bacillaceae	Aeribacillus	0	0	0.0833333333333333	0
+ASV00008	Bacteria	Proteobacteria	Gammaproteobacteria	Burkholderiales	Comamonadaceae	Polaromonas	0	0	0.0714285714285714	0
+ASV00021	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0.0566037735849057	0	0
+ASV00022	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0.0566037735849057	0	0
+ASV00011	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0	0	0.0555555555555556
+ASV00012	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0	0	0.0555555555555556
+ASV00013	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0	0.0476190476190476	0
+ASV00014	Bacteria	NA	NA	NA	NA	NA	0	0	0.0476190476190476	0
+ASV00015	NA	NA	NA	NA	NA	NA	0	0	0.0476190476190476	0
+ASV00016	Bacteria	NA	NA	NA	NA	NA	0	0	0.0476190476190476	0
+ASV00017	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	0	0	0	0.0416666666666667
+ASV00018	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0416666666666667
+ASV00041	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0.0377358490566038	0	0
+ASV00042	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0.0377358490566038	0	0
+ASV00043	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0.0377358490566038	0	0
+ASV00044	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	0	0.0377358490566038	0	0
+ASV00019	Bacteria	NA	NA	NA	NA	NA	0	0	0.0357142857142857	0
+ASV00020	Bacteria	Firmicutes	Clostridia	Peptostreptococcales-Tissierellales	Peptostreptococcaceae	Asaccharospora	0	0	0.0357142857142857	0
+ASV00023	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Eubacterium] eligens group	0	0	0	0.0277777777777778
+ASV00024	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0	0	0.0277777777777778
+ASV00025	Bacteria	Firmicutes	Clostridia	Oscillospirales	Oscillospiraceae	UCG-005	0	0	0	0.0277777777777778
+ASV00026	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Ruminococcus] gnavus group	0	0	0	0.0277777777777778
+ASV00027	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0	0	0.0277777777777778
+ASV00028	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0277777777777778
+ASV00029	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0277777777777778
+ASV00030	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0	0	0.0277777777777778
+ASV00031	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0277777777777778
+ASV00032	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0	0	0.0277777777777778
+ASV00033	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0	0	0.0277777777777778
+ASV00034	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0	0	0.0277777777777778
+ASV00035	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	0	0	0	0.0277777777777778
+ASV00036	Bacteria	Firmicutes	Clostridia	Oscillospirales	Oscillospiraceae	UCG-002	0	0	0	0.0277777777777778
+ASV00037	Bacteria	Firmicutes	Clostridia	Oscillospirales	Oscillospiraceae	UCG-002	0	0	0	0.0277777777777778
+ASV00038	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Ruminococcus	0	0	0	0.0277777777777778
+ASV00039	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0277777777777778
+ASV00040	Bacteria	Actinobacteriota	Coriobacteriia	Coriobacteriales	Coriobacteriaceae	Collinsella	0	0	0.0238095238095238	0
+ASV00056	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0.0188679245283019	0	0
+ASV00057	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	0	0.0188679245283019	0	0
+ASV00058	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0.0188679245283019	0	0
+ASV00059	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	0	0.0188679245283019	0	0
+ASV00060	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0.0188679245283019	0	0
+ASV00061	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0.0188679245283019	0	0
+ASV00062	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	0	0.0188679245283019	0	0
+ASV00045	Bacteria	Firmicutes	Clostridia	Christensenellales	Christensenellaceae	Christensenellaceae R-7 group	0	0	0	0.0138888888888889
+ASV00046	Bacteria	Firmicutes	Clostridia	Oscillospirales	Oscillospiraceae	UCG-002	0	0	0	0.0138888888888889
+ASV00047	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0	0	0.0138888888888889
+ASV00048	Bacteria	Firmicutes	Clostridia	Oscillospirales	Ruminococcaceae	Subdoligranulum	0	0	0	0.0138888888888889
+ASV00049	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Ruminococcus] gnavus group	0	0	0	0.0138888888888889
+ASV00050	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	0	0	0	0.0138888888888889
+ASV00051	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	0	0	0	0.0138888888888889
+ASV00052	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	Agathobacter	0	0	0	0.0138888888888889
+ASV00053	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Eubacterium] eligens group	0	0	0.0119047619047619	0
+ASV00054	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Eubacterium] eligens group	0	0	0.0119047619047619	0
+ASV00055	Bacteria	Firmicutes	Clostridia	Lachnospirales	Lachnospiraceae	[Eubacterium] eligens group	0	0	0.0119047619047619	0
